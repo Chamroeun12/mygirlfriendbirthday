@@ -1,0 +1,107 @@
+Build a static romantic website for my girlfriend using React JS + TailwindCSS (frontend only).
+Output complete working code with all files needed (or a single-file version if possible).
+Design must look modern, lovely, clean, and aesthetic with smooth animations.
+
+Requirements
+
+Tech
+
+React 18
+
+TailwindCSS
+
+No backend, no database
+
+Must work in Vite project
+
+Theme / Style
+
+Romantic color palette (soft pink, red, purple, cream)
+
+Modern layout, glassmorphism cards, subtle gradient background
+
+Smooth animations (fade-in, floating hearts, subtle glow)
+
+Responsive for mobile + desktop
+
+Website Pages / Sections (single-page scrolling is OK)
+
+Hero Section
+
+Big title: “Happy Birthday, My lovely ❤️”
+
+Subtitle: short love message
+
+Animated hearts floating in background
+
+CTA button: “Open My Letter”
+
+Love Letter Modal
+
+When button clicked, open a modal with a heartfelt message
+
+Add typing animation effect for the letter text
+
+Memory Timeline
+
+A timeline or cards: “How we met”, “First date”, “Favorite moment”, “Future dream”
+
+Each card has icon + short text
+
+Photo Gallery
+
+Use placeholder images (since no real photos)
+
+Masonry/grid gallery with hover zoom
+
+Reasons I Love You
+
+6–10 cute reasons displayed as cards
+
+Hover effects
+
+Countdown
+
+Countdown to: [17/Feb] (example: 2026-02-17 00:00)
+
+When countdown reaches 0: show surprise section
+
+Surprise Section
+
+Confetti animation (simple JS or CSS)
+
+A final message: “I love you forever 💖”
+
+Button: “Play Music” (use an included audio file placeholder or public URL)
+
+Footer
+
+Show: “© 2026 SARAN Chamroeun — Made with love”
+
+Content
+
+Use romantic wording, cute emojis, short meaningful text
+
+Keep everything easy to edit in a single config object (name, date, messages, timeline items)
+
+Code Quality
+
+Clean component structure (Hero, Gallery, Timeline, etc.)
+
+Explain how to run (npm install, npm run dev)
+
+Include Tailwind setup instructions if required
+
+Custom Info
+
+Girlfriend name: My lovely
+
+My name: SARAN Chamroeun
+
+Birthday date/time: 2026-02-17 00:00 (Asia/Phnom_Penh)
+
+Relationship vibe: sweet, supportive, funny
+
+Now generate the full project code.
+
+Make it single-file: put all React code in App.jsx and include Tailwind classes directly; avoid extra dependencies.

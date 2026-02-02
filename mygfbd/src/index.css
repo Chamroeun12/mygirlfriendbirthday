@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --glass: rgba(255,255,255,0.12);
+  --glass-2: rgba(255,255,255,0.06);
+}
+
+html,body,#root{height:100%;}
+body{
+  @apply bg-gradient-to-br from-rose-50 via-purple-50 to-amber-50 min-h-screen antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.glass{
+  backdrop-filter: blur(8px) saturate(120%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* Floating hearts */
+.heart{
+  width:24px;height:24px;position:absolute;opacity:0.9;animation:floatUp 8s linear infinite;
+}
+@keyframes floatUp{
+  0%{transform:translateY(20vh) scale(0.6);opacity:0}
+  10%{opacity:1}
+  100%{transform:translateY(-40vh) scale(1);opacity:0}
+}
+
+/* Typing caret */
+.typing{border-right:2px solid rgba(255,255,255,0.6);padding-right:4px}
+
+/* Confetti pieces */
+.confetti-piece{position:absolute;width:10px;height:14px;opacity:0.95;animation:fall 3s linear infinite}
+@keyframes fall{0%{transform:translateY(-10vh) rotate(0)}100%{transform:translateY(110vh) rotate(720deg)}}
